@@ -8,8 +8,8 @@
   "2026-11-22"
  ],
  "answers/": [
-  "3698033614af00bc",
-  "2026-11-27"
+  "e589c98a5efc131e",
+  "2026-12-10"
  ],
  "companies/": [
   "490a6da85d82d476",
@@ -308,20 +308,20 @@
   "2026-11-22"
  ],
  "source/ceylon-tea/": [
-  "c3f53d473178e7dc",
-  "2026-11-22"
+  "982d923b793f3eab",
+  "2026-12-10"
  ],
  "source/ceylon-tea/auction-prices/": [
-  "58e47ec06584acb3",
-  "2026-11-22"
+  "ab94ddc4d942cb10",
+  "2026-12-10"
  ],
  "source/ceylon-tea/auction-prices/2025/": [
   "460b178f836be936",
   "2026-11-22"
  ],
  "source/ceylon-tea/auction-prices/2026/": [
-  "661a898d4e09293e",
-  "2026-11-22"
+  "cdfa4c69fca5e328",
+  "2026-12-10"
  ],
  "source/ceylon-tea/auction-prices/april-2025/": [
   "daab24d2d5f6359e",
@@ -343,6 +343,10 @@
   "880382cb6545ce72",
   "2026-11-22"
  ],
+ "source/ceylon-tea/auction-prices/december-2026/": [
+  "c2cf989f87c7a653",
+  "2026-12-10"
+ ],
  "source/ceylon-tea/auction-prices/february-2025/": [
   "0f326f7bd3c0e661",
   "2026-11-22"
@@ -352,8 +356,8 @@
   "2026-11-22"
  ],
  "source/ceylon-tea/auction-prices/high-grown/": [
-  "6c7e2dbe5bc05377",
-  "2026-11-22"
+  "c54912deb868988b",
+  "2026-12-10"
  ],
  "source/ceylon-tea/auction-prices/january-2025/": [
   "918de6c574f02e9d",
@@ -380,8 +384,8 @@
   "2026-11-22"
  ],
  "source/ceylon-tea/auction-prices/low-grown/": [
-  "fd8c902e53e895d6",
-  "2026-11-22"
+  "bd160052ea271a48",
+  "2026-12-10"
  ],
  "source/ceylon-tea/auction-prices/march-2025/": [
   "b9a7ff61188ad4f0",
@@ -400,16 +404,16 @@
   "2026-11-22"
  ],
  "source/ceylon-tea/auction-prices/medium-grown/": [
-  "5261d258eb6d996d",
-  "2026-11-22"
+  "dea12c4e1b2f1908",
+  "2026-12-10"
  ],
  "source/ceylon-tea/auction-prices/november-2025/": [
   "dcd49ea675a45672",
   "2026-11-22"
  ],
  "source/ceylon-tea/auction-prices/november-2026/": [
-  "e904278700a2ed39",
-  "2026-11-22"
+  "15b9c2327ae26882",
+  "2026-12-10"
  ],
  "source/ceylon-tea/auction-prices/october-2025/": [
   "bfaebe71362174ad",
@@ -428,8 +432,8 @@
   "2026-11-22"
  ],
  "source/ceylon-tea/green-leaf-price-calculator/": [
-  "ff09067a8b206c0d",
-  "2026-11-22"
+  "b9c8f8b224967983",
+  "2026-12-10"
  ],
  "source/coco-peat-coir/": [
   "15155ed358462648",

@@ -9,21 +9,21 @@
   "quantity": "thousand kg"
  },
  "latest_sale": {
-  "date": "2026-11-04",
-  "avg_high": 1174.33,
-  "avg_medium": 998.93,
-  "avg_low": 1266.82,
-  "avg_total": 1206.02,
-  "qty_total": 4456.0
+  "date": "2026-12-02",
+  "avg_high": 1142.97,
+  "avg_medium": 966.07,
+  "avg_low": 1270.79,
+  "avg_total": 1198.3,
+  "qty_total": 4493.0
  },
  "year_to_date": {
   "year": 2026,
-  "sales": 43,
-  "avg_high": 1118.29,
-  "avg_medium": 978.19,
-  "avg_low": 1272.64,
-  "avg_total": 1192.6,
-  "change_vs_same_period_last_year_pct": 1.22
+  "sales": 47,
+  "avg_high": 1121.49,
+  "avg_medium": 979.53,
+  "avg_low": 1274.07,
+  "avg_total": 1194.24,
+  "change_vs_same_period_last_year_pct": 1.12
  },
  "months": [
   {
@@ -204,11 +204,19 @@
   },
   {
    "month": "2026-11",
+   "sales": 4,
+   "avg_high": 1164.57,
+   "avg_medium": 1001.25,
+   "avg_low": 1288.89,
+   "avg_total": 1214.03
+  },
+  {
+   "month": "2026-12",
    "sales": 1,
-   "avg_high": 1174.33,
-   "avg_medium": 998.93,
-   "avg_low": 1266.82,
-   "avg_total": 1206.02
+   "avg_high": 1142.97,
+   "avg_medium": 966.07,
+   "avg_low": 1270.79,
+   "avg_total": 1198.3
   }
  ],
  "note": "Monthly figures are quantity weighted averages of each month's sales, calculated by Tech Destination Sri Lanka."
